@@ -50,8 +50,7 @@
                 style="@style/DetailBannerTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_weight="2"
-                android:text="@string/detail_placeholder_title" />
+                android:layout_weight="2" />
         </LinearLayout>
     </FrameLayout>
 
@@ -60,64 +59,51 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="2"
+        android:background="@drawable/card_background"
         android:orientation="vertical"
         android:padding="@dimen/spacing_medium">
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/tv_detail_title"
+            style="@style/CardTitle"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:background="@drawable/card_background"
-            android:orientation="vertical"
-            android:padding="@dimen/spacing_medium">
+            android:layout_height="wrap_content" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/divider_height"
+            android:layout_marginTop="@dimen/spacing_small"
+            android:background="@color/card_stroke" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
 
             <TextView
-                android:id="@+id/tv_detail_title"
-                style="@style/CardTitle"
+                android:id="@+id/tv_detail_content"
+                style="@style/DetailBody"
                 android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingTop="@dimen/spacing_small">
+
+            <TextView
+                android:id="@+id/tv_detail_status"
+                style="@style/DetailBody"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/detail_placeholder_title" />
-
-            <View
-                android:layout_width="match_parent"
-                android:layout_height="@dimen/divider_height"
-                android:layout_marginTop="@dimen/spacing_small"
-                android:background="@color/card_stroke" />
-
-            <ScrollView
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:fillViewport="true">
-
-                <TextView
-                    android:id="@+id/tv_detail_content"
-                    style="@style/DetailBody"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/detail_placeholder_content" />
-            </ScrollView>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center"
-                android:orientation="horizontal"
-                android:paddingTop="@dimen/spacing_small">
-
-                <ImageView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:contentDescription="@null"
-                    android:src="@drawable/ic_check" />
-
-                <TextView
-                    android:id="@+id/tv_detail_status"
-                    style="@style/DetailBody"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="@dimen/spacing_small"
-                    android:text="@string/detail_placeholder_status" />
-            </LinearLayout>
+                android:drawableStart="@drawable/ic_check"
+                android:drawablePadding="@dimen/spacing_small"
+                android:paddingStart="@dimen/spacing_small"
+                android:paddingEnd="@dimen/spacing_small" />
         </LinearLayout>
     </LinearLayout>
 

@@ -17,11 +17,6 @@
     <string name="toast_clubs">Clubs clicked</string>
     <string name="toast_support">Support clicked</string>
 
-    <!-- Detail screen placeholder text (Part F), replaced from arrays.xml in Part H. -->
-    <string name="detail_placeholder_title">This is a title</string>
-    <string name="detail_placeholder_content">This is content</string>
-    <string name="detail_placeholder_status">Facilities checked</string>
-
     <string name="detail_checked">%1$s checked</string>
 
     <!-- Short topic labels, in the same order as the arrays in arrays.xml. -->
