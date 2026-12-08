@@ -74,6 +74,7 @@
                     android:layout_height="0dp"
                     android:layout_weight="1"
                     android:contentDescription="@string/label_facilities"
+                    android:background="@drawable/btn_selector"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_facilities" />
 
@@ -98,6 +99,7 @@
                     android:layout_height="0dp"
                     android:layout_weight="1"
                     android:contentDescription="@string/label_events"
+                    android:background="@drawable/btn_selector"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_events" />
 
@@ -130,6 +132,7 @@
                     android:layout_height="0dp"
                     android:layout_weight="1"
                     android:contentDescription="@string/label_clubs"
+                    android:background="@drawable/btn_selector"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_clubs" />
 
@@ -154,6 +157,7 @@
                     android:layout_height="0dp"
                     android:layout_weight="1"
                     android:contentDescription="@string/label_support"
+                    android:background="@drawable/btn_selector"
                     android:scaleType="fitCenter"
                     android:src="@drawable/img_btn_support" />
 

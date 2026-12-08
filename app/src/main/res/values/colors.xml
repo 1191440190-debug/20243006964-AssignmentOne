@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Brand colours (Part C). -->
+    <color name="green">#1B5E20</color>
+    <color name="light_green">#66BB6A</color>
+
     <color name="white">#FFFFFFFF</color>
     <color name="black">#FF000000</color>
     <color name="background">#FFFFFFFF</color>
