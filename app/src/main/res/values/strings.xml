@@ -10,4 +10,10 @@
     <string name="label_events">Events</string>
     <string name="label_clubs">Clubs</string>
     <string name="label_support">Support</string>
+
+    <!-- Toast messages shown when a button is tapped (Part E). -->
+    <string name="toast_facilities">Facilities clicked</string>
+    <string name="toast_events">Events clicked</string>
+    <string name="toast_clubs">Clubs clicked</string>
+    <string name="toast_support">Support clicked</string>
 </resources>

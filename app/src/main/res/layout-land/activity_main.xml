@@ -67,6 +67,7 @@
                 android:background="@drawable/btn_selector"
                 android:contentDescription="@string/label_facilities"
                 android:scaleType="fitCenter"
+                android:onClick="onFacilitiesClicked"
                 android:src="@drawable/img_btn_facilities" />
 
             <TextView
@@ -92,6 +93,7 @@
                 android:background="@drawable/btn_selector"
                 android:contentDescription="@string/label_events"
                 android:scaleType="fitCenter"
+                android:onClick="onEventsClicked"
                 android:src="@drawable/img_btn_events" />
 
             <TextView
@@ -117,6 +119,7 @@
                 android:background="@drawable/btn_selector"
                 android:contentDescription="@string/label_clubs"
                 android:scaleType="fitCenter"
+                android:onClick="onClubsClicked"
                 android:src="@drawable/img_btn_clubs" />
 
             <TextView
@@ -142,6 +145,7 @@
                 android:background="@drawable/btn_selector"
                 android:contentDescription="@string/label_support"
                 android:scaleType="fitCenter"
+                android:onClick="onSupportClicked"
                 android:src="@drawable/img_btn_support" />
 
             <TextView
