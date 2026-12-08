@@ -1,4 +1,13 @@
 <resources>
     <string name="app_name">AssignmentOne</string>
-    <string name="placeholder_message">Hello World!</string>
+
+    <!-- Welcome banner -->
+    <string name="welcome_message">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+    <string name="banner_content_description">CampusLife welcome banner showing a University of Waikato building</string>
+
+    <!-- The four service areas shown on the main screen -->
+    <string name="label_facilities">Facilities</string>
+    <string name="label_events">Events</string>
+    <string name="label_clubs">Clubs</string>
+    <string name="label_support">Support</string>
 </resources>
