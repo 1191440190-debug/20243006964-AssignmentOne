@@ -21,4 +21,14 @@
     <string name="detail_placeholder_title">This is a title</string>
     <string name="detail_placeholder_content">This is content</string>
     <string name="detail_placeholder_status">Facilities checked</string>
+
+    <string name="detail_checked">%1$s checked</string>
+
+    <!-- Short topic labels, in the same order as the arrays in arrays.xml. -->
+    <string-array name="string_array_labels">
+        <item>Facilities</item>
+        <item>Events</item>
+        <item>Clubs</item>
+        <item>Support</item>
+    </string-array>
 </resources>
